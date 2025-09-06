@@ -1,0 +1,7 @@
+name: SApples
+version: '1.0.0'
+main: com.unfamoussoul.sApples.SApples
+api-version: '1.21'
+authors: [ UnFamousSoul ]
+website: https://github.com/UnFamousSoul
+folia-supported: true
